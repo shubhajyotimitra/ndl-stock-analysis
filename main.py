@@ -54,6 +54,7 @@ plt.xlabel("Date")
 plt.ylabel("Price (INR)")
 plt.xticks(rotation=45)
 plt.tight_layout()
+plt.savefig("images/price_plot.png")
 plt.show()
 
 # Volatility plot
@@ -65,6 +66,7 @@ plt.xlabel("Date")
 plt.ylabel("Volatility")
 plt.xticks(rotation=45)
 plt.tight_layout()
+plt.savefig("images/volatility_plot.png")
 plt.show()
 
 # Performance Metrics
@@ -100,4 +102,5 @@ plt.axhline(70, color='red', linestyle='--')
 plt.axhline(30, color='green', linestyle='--')
 plt.xticks(rotation=45)
 plt.tight_layout()
+plt.savefig("images/rsi_plot.png")
 plt.show()
